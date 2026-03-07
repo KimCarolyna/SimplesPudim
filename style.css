@@ -4,14 +4,17 @@
     box-sizing: border-box;
 }
 
+img{
+    display:block;
+    max-width:100%;
+    height:auto;
+}
+
 .bg {
     position: absolute;
     width: 100%;
     height: 100%;
     object-fit: contain;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%) scale(1.05);
 }
 
 .hero {
@@ -137,7 +140,7 @@
     stroke-linejoin: round;
     stroke-linecap: round;
 
-filter:
+    filter:
     drop-shadow(-5px 8px 0 #bdbdbdc0)
     drop-shadow(14px 14px 25px rgba(0,0,0,0.5))
     drop-shadow(0px -3px 6px rgba(255,255,255,0.7)); 
@@ -169,3 +172,115 @@ filter:
     width: 290px;
     z-index: 3;
 }
+
+.historia{
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.bg-historia {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.historia-container {
+    position: relative;
+    z-index: 2;
+}
+
+.historia-container h2 {
+    position: absolute;
+    font-family: 'Lobster', cursive;
+    font-size: 45px;
+    color: #7b3b25;
+    letter-spacing: 2px;
+    text-shadow: none;
+    white-space: nowrap;
+    font-weight: normal;
+
+    top: 35px;
+    left: 566px;
+}
+
+.intro-historia {
+    position: absolute;
+    z-index: 2;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #020202;
+    text-shadow: #020202a2;
+    line-height: 1.6;
+    text-align: left;
+    white-space: nowrap;
+
+    left: 40px;
+    top: 70px;
+}
+
+.historia-texto p {
+    position: absolute;
+}
+
+.texto-1 {
+    position: absolute;
+    top: 249px;
+    left: 80px;
+    max-width: 950px;
+    padding: 20px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #020202;
+    text-shadow: #020202a2;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.titulo-curiosidades {
+    position: absolute;
+    top: 470px;
+    left: 220px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: #070707;
+}
+
+.texto-2 {
+    position: absolute;
+    top: 535px;
+    left: 100px;
+    max-width: 800px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #020202;
+    text-shadow: #020202a2;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.selo-historia {
+    position: absolute;
+    top: -50px;
+    left: 1200px;
+    width: 420px;
+    z-index: 3;
+}
+
+.pudins-historia {
+    position: absolute;
+    top: 170px;
+    left: 935px;
+    width: 450px;
+    z-index: 3;
+}
+
