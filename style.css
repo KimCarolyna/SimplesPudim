@@ -160,6 +160,8 @@ img{
     transform:translate(-50%,-50%);
     width:60%;
     max-width:900px;
+    min-width:600px;
+    z-index:2;
 }
 
 .selo {
@@ -467,45 +469,28 @@ img{
 }
 
 .rodapé {
-    position: absolute;
-    top: 663px;
-    left: 28%;
-    font-size: 1.3rem;
-    font-family: 'Nunito', sans-serif;
-    transform: translateX(-50%);
-    width: 200px;
-    font-size: 1.6rem;
-    font-weight: 500;
-    white-space: nowrap;
+    position:absolute;
+    top:663px;
+    left:50%;
+    transform:translateX(-50%);
+    font-size:1.3rem;
+    font-family:'Nunito',sans-serif;
+    white-space:nowrap;
 }
 
-.facebook{
-    position: absolute;
-    width: 300px;
-    top: 520px;
-    left: 300px;
-    cursor: pointer;
-    transition: transform 0.3s;
-}
-
-.instagram{
-    position: absolute;
-    width: 300px;
-    top: 528px;
-    left: 570px;
-    cursor: pointer;
-    transition: transform 0.3s;
-}
-
+.facebook,
+.instagram,
 .whatsapp{
-    position: absolute;
-    width: 300px;
-    top: 532px;
-    left: 887px;
-    cursor: pointer;
-    transition: transform 0.3s;
+    position:absolute;
+    width:220px;
+    top:520px;
+    cursor:pointer;
+    transition:transform .3s;
 }
 
+.facebook{ left:300px; }
+.instagram{ left:570px; }
+.whatsapp{ left:840px; }
 .facebook:hover,
 .instagram:hover,
 .whatsapp:hover{
