@@ -5,8 +5,8 @@
 }
 
 html, body{
-    min-width:1400px;
-    overflow-x:auto;
+    width: 100%;
+    overflow-x: hidden;
 }
 
 img{
@@ -43,10 +43,12 @@ img{
 
 .hero-content {
     position: absolute;
-    top: 320px;
+    top: 43%;
     left: 50%;
     transform: translateX(-50%);
     z-index: 2;
+    width: 39%;
+    max-width: 800px;
     text-align: center;
     color: white;
 }
@@ -60,7 +62,7 @@ img{
 }
 .subtitulo-arco {
     width: 100%;
-    top: -70px;
+    top: -30px;
     left: 43%;
     max-width: 400px;
     position: absolute;
@@ -180,6 +182,35 @@ img{
     transform: translateX(120%);
     width: 290px;
     z-index: 3;
+}
+
+.menu-topo {
+    position: absolute;
+    top: 30px;        
+    left: 50%;        
+    transform: translateX(-50%);
+    z-index: 10;      
+    display: flex;
+    gap: 40px;        
+}
+
+.btn-menu {
+    text-decoration: none;
+    color: #d44106;     
+    font-family: 'Nunito', sans-serif;
+    -webkit-text-stroke: 1.5px #d44106; 
+    font-weight: 900;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 10px 0px;
+    border-bottom: 2px solid transparent; 
+    transition: 0.3s;
+}
+
+.btn-menu:hover {
+    color: #f83a00;   
+    -webkit-text-stroke: 1.5px #f83a00;
 }
 
 .historia{
@@ -478,22 +509,566 @@ img{
     white-space:nowrap;
 }
 
-.facebook,
-.instagram,
-.whatsapp{
-    position:absolute;
-    width:220px;
-    top:520px;
-    cursor:pointer;
-    transition:transform .3s;
+.botoes-sociais{
+    position: absolute;
+    top: 540px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 40px;
 }
 
-.facebook{ left:300px; }
-.instagram{ left:570px; }
-.whatsapp{ left:840px; }
+.facebook{
+    position: absolute;
+    width: 300px;
+    top: 520px;
+    left: 300px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.instagram{
+    position: absolute;
+    width: 300px;
+    top: 528px;
+    left: 570px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.whatsapp{
+    position: absolute;
+    width: 300px;
+    top: 532px;
+    left: 887px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
 .facebook:hover,
 .instagram:hover,
 .whatsapp:hover{
     transform: scale(1.15);
 }
 
+@media screen and (min-width: 1522px) and (min-height: 709px) {
+    .hero-content {
+        position: absolute;
+        top: 43%;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 2;
+        width: 39%;
+    }
+
+    .hero-subtitulo {
+        margin-bottom: 460px;
+    }
+
+    .subtitulo-arco {
+        width: 100%;
+        top: -30px;
+        left: 43%;
+        max-width: 400px;
+        position: absolute;
+        transform: translateX(-50%);
+    }
+
+    .titulo-principal {
+        position: relative;
+        width: 600px;
+        height: 300px; 
+    }
+
+    .linha1 {
+        position: absolute;
+        top: 150px;
+        left: 195px;
+    }
+
+    .linha2-svg {
+        position: absolute;
+        top: 135px;
+        left: 0%;
+        width: 100%;
+    }
+
+    .pudim-svg {
+        position: absolute;
+        top: 152px;
+        left: 22%;
+        width: 100%;
+    }
+
+    .pudim {
+        position: absolute;
+        top: 56%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        width: 60%;
+        max-width: 900px;
+        min-width: 600px;
+        z-index: 2;
+    }
+
+    .selo {
+        position: absolute;
+        top: -1px;
+        left: 58%;
+        transform: translateX(-220%);
+        width: 400px;
+        z-index: 3;
+    }
+
+    .lampada {
+        position: absolute;
+        top: 88px;
+        right: 47%;
+        transform: translateX(120%);
+        width: 290px;
+        z-index: 3;
+    }
+
+    .btn-menu {
+        text-decoration: none;
+        color: #d44106;     
+        font-family: 'Nunito', sans-serif;
+        -webkit-text-stroke: 1.5px #d44106; 
+        font-weight: 900;
+        font-size: 1.1rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        padding: 10px 0px;
+        border-bottom: 2px solid transparent; 
+        transition: 0.3s;
+    }
+
+    .btn-menu:hover {
+        color: #f83a00;   
+        -webkit-text-stroke: 1.5px #f83a00;
+    }
+
+    .historia{
+        position: relative;
+        height: 100vh;
+        overflow: hidden;
+}
+
+    .bg-historia {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+}
+
+    .historia-container {
+        position: relative;
+        z-index: 2;
+}
+
+    .historia-container h2 {
+        position: absolute;
+        font-family: 'Lobster', cursive;
+        font-size: 45px;
+        color: #7b3b25;
+        letter-spacing: 2px;
+        text-shadow: none;
+        white-space: nowrap;
+        font-weight: normal;
+
+        top: 35px;
+        left: 566px;
+}
+
+    .intro-historia {
+        position: absolute;
+        z-index: 2;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        font-family: 'Open Sans', sans-serif;
+        font-size: 1.5rem;
+        font-weight: 500;
+        color: #020202;
+        text-shadow: #020202a2;
+        line-height: 1.6;
+        text-align: left;
+        white-space: nowrap;
+
+        left: 40px;
+        top: 70px;
+}
+
+    .historia-texto p {
+        position: absolute;
+}
+
+    .texto-1 {
+        position: absolute;
+        top: 249px;
+        left: 80px;
+        max-width: 950px;
+        padding: 20px;
+        font-family: 'Nunito', sans-serif;
+        font-size: 1.3rem;
+        font-weight: 800;
+        color: #020202;
+        text-shadow: #020202a2;
+        line-height: 1.6;
+        text-align: left;
+}
+
+    .titulo-curiosidades {
+        position: absolute;
+        top: 470px;
+        left: 220px;
+        font-family: 'Open Sans', sans-serif;
+        font-size: 25px;
+        font-weight: 700;
+        color: #070707;
+}
+
+    .texto-2 {
+        position: absolute;
+        top: 535px;
+        left: 100px;
+        max-width: 800px;
+        font-family: 'Nunito', sans-serif;
+        font-size: 1.3rem;
+        font-weight: 800;
+        color: #020202;
+        text-shadow: #020202a2;
+        line-height: 1.6;
+        text-align: left;
+}
+
+    .selo-historia {
+        position: absolute;
+        top: -50px;
+        left: 1200px;
+        width: 420px;
+        z-index: 3;
+}
+
+    .pudins-historia {
+        position: absolute;
+        top: 170px;
+        left: 935px;
+        width: 450px;
+        z-index: 3;
+}
+
+    .receita {
+        position: relative;
+        height: 100vh;
+        overflow: hidden;
+}
+    .bg-receita {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+}
+
+    .receita-container {
+        position: relative;
+        z-index: 2;
+}
+
+    .receita-container h2 {
+        position: absolute;
+        font-family: 'Lobster', cursive;
+        font-size: 45px;
+        color: #7b3b25;
+        letter-spacing: 2px;
+        text-shadow: none;
+        white-space: nowrap;
+        font-weight: normal;
+        text-align: center;
+
+        top: 40px;
+        left: 580px;
+}
+
+    .titulo-ingredientes {
+        position: absolute;
+        top: 207px;
+        left: 305px;
+        font-family: 'Open Sans', sans-serif;
+        font-size: 25px;
+        font-weight: 700;
+        color: #070707;
+}
+
+    .titulo-mododepreparo {
+        position: absolute;
+        top: 207px;
+        left: 795px;
+        font-family: 'Open Sans', sans-serif;
+        font-size: 25px;
+        font-weight: 700;
+        color: #070707;
+}
+
+    .rc-texto-1 {
+        position: absolute;
+        top: 270px;
+        left: 290px;
+        max-width: 400px;
+        font-family: 'Poppins', sans-serif;
+        font-size: 1.3rem;
+        font-weight: 500;
+        color: #020202;
+        text-shadow: #020202a2;
+        line-height: 1.6;
+        text-align: left;
+}
+
+     .rc-texto-2 {
+        position: absolute;
+        top: 270px;
+        left: 720px;
+        max-width: 400px;
+        font-family: 'Poppins', sans-serif;
+        font-size: 1.3rem;
+        font-weight: 500;
+        color: #020202;
+        text-shadow: #020202a2;
+        line-height: 1.6;
+        text-align: left;
+        white-space: nowrap;
+}
+
+    .rc-texto-3 {
+        position: absolute;
+        top: 540px;
+        left: 290px;
+        max-width: 400px;
+        font-family: 'Poppins', sans-serif;
+        font-size: 1.3rem;
+        font-weight: 500;
+        color: #020202;
+        text-shadow: #020202a2;
+        line-height: 1.6;
+        text-align: left;
+        white-space: nowrap;
+}
+
+    .selo-receita {
+        position: absolute;
+        top: -50px;
+        left: -30px;
+        width: 420px;
+        z-index: 3;
+}
+
+    .compartilhar {
+        position: relative;
+        height: 100vh;
+        overflow: hidden;
+}
+
+    .bg-compartilhar {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+}
+
+    .compartilhar-container {
+        position: relative;
+        z-index: 2;
+}
+
+    .compartilhar-container h2 {
+        position: absolute;
+        font-family: 'Lato', cursive;
+        font-size: 45px;
+        color: #000000;
+        letter-spacing: 2px;
+        text-shadow: none;
+        white-space: nowrap;
+        font-weight: normal;
+        text-align: center;
+        font-weight: 600;
+
+        top: 40px;
+        left: 430px;
+}
+
+    .subtitulo-lhar {
+        width: 100%;
+        top: 30px;
+        left: 46.5%;
+        max-width: 400px;
+        position: absolute;
+        margin: 0 auto;
+        display: block;
+        transform: translateX(-50%);
+        overflow: visible;
+}
+
+    .subtitulo-lhar text {
+        fill: rgb(0, 0, 0);
+        font-family: 'Open Sans', sans-serif;
+        font-weight: 600;   
+        font-size: 40px;      
+        letter-spacing: 6px;  
+        stroke: black;        
+        stroke-width: 2px;    
+}
+
+    .clique-icones {
+        position: absolute;
+        top: 480px;
+        left: 50%;
+        font-size: 1.2rem;
+        font-family: 'Lato', sans-serif;
+        transform: translateX(-50%);
+        width: 200px;
+        text-align: center;
+        font-size: 1.6rem;
+        font-weight: 500;
+}
+
+    .rodapé {
+        position:absolute;
+        top:663px;
+        left:50%;
+        transform:translateX(-50%);
+        font-size:1.3rem;
+        font-family:'Nunito',sans-serif;
+        white-space:nowrap;
+}
+
+    .botoes-sociais{
+        position: absolute;
+        top: 540px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 40px;
+}
+
+    .facebook{
+        position: absolute;
+        width: 300px;
+        top: 520px;
+        left: 300px;
+        cursor: pointer;
+        transition: transform 0.3s;
+}
+
+    .instagram{
+        position: absolute;
+        width: 300px;
+        top: 528px;
+        left: 570px;
+        cursor: pointer;
+        transition: transform 0.3s;
+}
+
+    .whatsapp{
+        position: absolute;
+        width: 300px;
+        top: 532px;
+        left: 887px;
+        cursor: pointer;
+        transition: transform 0.3s;
+}
+
+    .facebook:hover,
+    .instagram:hover,
+    .whatsapp:hover{
+        transform: scale(1.15);
+}
+}
+
+@media (max-width: 1440px){
+    .selo {
+        position: absolute;
+        top: -1px;
+        left: 61%;
+        transform: translateX(-220%);
+        width: 400px;
+        z-index: 3;
+}
+    .selo-historia {
+        position: absolute;
+        top: -50px;
+        left: 1167px;
+        width: 420px;
+        z-index: 3;
+}
+
+    .pudins-historia {
+        position: absolute;
+        top: 170px;
+        left: 890px;
+        width: 450px;
+        z-index: 3;
+}
+
+    .titulo-curiosidades {
+        position: absolute;
+        top: 470px;
+        left: 190px;
+        font-family: 'Open Sans', sans-serif;
+        font-size: 25px;
+        font-weight: 700;
+        color: #070707;
+}
+
+        .titulo-ingredientes {
+        position: absolute;
+        top: 207px;
+        left: 280px;
+        font-family: 'Open Sans', sans-serif;
+        font-size: 25px;
+        font-weight: 700;
+        color: #070707;
+}
+
+    .titulo-mododepreparo {
+        position: absolute;
+        top: 207px;
+        left: 770px;
+        font-family: 'Open Sans', sans-serif;
+        font-size: 25px;
+        font-weight: 700;
+        color: #070707;
+}
+
+    .rc-texto-2 {
+        position: absolute;
+        top: 270px;
+        left: 680px;
+        max-width: 400px;
+        font-family: 'Poppins', sans-serif;
+        font-size: 1.3rem;
+        font-weight: 500;
+        color: #020202;
+        text-shadow: #020202a2;
+        line-height: 1.6;
+        text-align: left;
+        white-space: nowrap;
+}
+
+    .rc-texto-3 {
+        position: absolute;
+        top: 540px;
+        left: 150px;
+        max-width: 400px;
+        font-family: 'Poppins', sans-serif;
+        font-size: 1.3rem;
+        font-weight: 500;
+        color: #020202;
+        text-shadow: #020202a2;
+        line-height: 1.6;
+        text-align: left;
+        white-space: nowrap;
+}
+}

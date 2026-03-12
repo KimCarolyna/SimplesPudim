@@ -38,6 +38,19 @@ O site é dividido em quatro seções principais:
 
 ---
 
+# 💻 Resolução Recomendada
+
+Este projeto foi desenvolvido com foco em **telas de computador e notebook**.
+
+Para melhor visualização do layout, recomenda-se utilizar uma resolução mínima de aproximadamente:
+
+**1522 × 709**
+
+O site foi otimizado especialmente para resoluções próximas de **1920 × 1080 (Full HD)**.  
+Em resoluções menores, alguns elementos podem apresentar pequenas variações de posicionamento devido ao uso de **media queries** e **posicionamento absoluto no layout**.
+
+---
+
 # 🧰 Tecnologias Utilizadas
 
 - **HTML5**
