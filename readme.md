@@ -7,7 +7,7 @@ O objetivo do projeto é demonstrar a criação de uma página web utilizando **
 ---
 
 # 🚀 Demonstração
-Você pode visualizar o projeto online através do link abaixo:
+Você pode visualizar o projeto online através do link abaixo: simplespudim.netlify.app
 
 ---
 
